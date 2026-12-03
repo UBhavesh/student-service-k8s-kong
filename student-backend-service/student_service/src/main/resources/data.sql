@@ -1,0 +1,10 @@
+insert into students (name,mobile_number,address) values ('Student1',12345,'Address11');
+insert into students (name,mobile_number,address) values ('Student2',67890,'Address12');
+insert into students (name,mobile_number,address) values ('Student3',454,'Address13');
+insert into students (name,mobile_number,address) values ('Student4',678545490,'Address14');
+insert into students (name,mobile_number,address) values ('Student5',67894230,'Address15');
+insert into students (name,mobile_number,address) values ('Student6',678,'Address16');
+insert into students (name,mobile_number,address) values ('Student7',67890,'Address17');
+insert into students (name,mobile_number,address) values ('Student8',67823223,'Address18');
+insert into students (name,mobile_number,address) values ('Student9',678906544,'Address19');
+insert into students (name,mobile_number,address) values ('Student10',678902324,'Address20');

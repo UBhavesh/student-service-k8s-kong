@@ -23,6 +23,7 @@ jobs:
 
     # Step 3: Build project with Maven (this creates target/)
     - name: Build with Maven
+      working-directory: ./student-backend-service/student_service
       run: mvn clean package
 
 
@@ -38,6 +39,6 @@ jobs:
     - name: Build and push Docker image
       uses: docker/build-push-action@v5
       with:
-        context: .
+        context: ./student-backend-service/student_service
         push: true
         tags: bhaveshupadhyay/student-service-bakend:latest

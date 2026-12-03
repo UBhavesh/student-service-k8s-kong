@@ -12,7 +12,7 @@ spec:
       labels:
         app: student-service
     spec:
-      containers:sp
+      containers:
         - name: student-service-container
           image: bhaveshupadhyay/student-service-bakend:latest
           ports:

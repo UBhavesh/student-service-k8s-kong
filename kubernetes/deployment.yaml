@@ -12,9 +12,9 @@ spec:
       labels:
         app: student-service
     spec:
-      containers:
+      containers:sp
         - name: student-service-container
-          image: spdkdksp/student-service-bakend:latest
+          image: bhaveshupadhyay/student-service-bakend:latest
           ports:
           - containerPort: 8080
           livenessProbe:

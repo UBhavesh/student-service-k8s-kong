@@ -1,0 +1,11 @@
+_format_version: "3.0"
+
+services:
+  - name: student-backend
+    url: http://student-backend-service:8080
+    path: /studentService
+    routes:
+      - name: get-all-students-route
+        paths:
+          - /getAllStudents
+        strip_path: false
